@@ -1,3 +1,6 @@
+import Lista.java;
+import Celula.java;
+
 public class MainClass {
   public static void main(String[] args) {
     Lista<String> lista = new Lista<>();
